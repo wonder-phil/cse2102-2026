@@ -1,0 +1,23 @@
+
+[{
+    "id":1,
+    "question": "What is the capital of Connecticut?",
+    "answers": [{ "answer-id":"1", "answer":"Stamford", "isCorrect":false }, 
+                { "answer-id":"2", "answer": "Storrs", "isCorrect":false }, 
+                { "answer-id":"3", "answer": "Hartford", "isCorrect":true } ]
+  },
+  {
+    "id":2,
+    "question": "What is the square root of 16?",
+    "answers": [{ "answer-id":"4", "answer": "4", "isCorrect":true }, 
+                { "answer-id":"5", "answer": "8", "isCorrect":false }, 
+                { "answer-id":"6", "answer":"16", "isCorrect":false }]
+  },
+  {
+    "id":3,
+    "question": "What type of number is 101?",
+    "answers": [{ "answer-id":"7", "answer": "prime", "isCorrect":true }, 
+                { "answer-id":"8", "answer": "composite", "isCorrect":false }, 
+                { "answer-id":"9", "answer":"neigher", "isCorrect":false }, { "answer-id":"10", "answer":"both", "isCorrect":false }]
+  }
+]
